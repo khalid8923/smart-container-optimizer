@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Smart Container Optimizer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D7EDFF"/>
+      <stop offset="1" stop-color="#B9DEFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#bg)"/>
+  <circle cx="43" cy="23" r="10" fill="#F8DCEB" stroke="#20324A" stroke-width="2.4"/>
+  <path d="M14 36 L25 29 L36 36 L25 43 Z" fill="#FFFFFF" stroke="#20324A" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M14 36 V47 L25 54 V43 Z" fill="#FFE2C9" stroke="#20324A" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M36 36 V47 L25 54 V43 Z" fill="#FFFFFF" stroke="#20324A" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
